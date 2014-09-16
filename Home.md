@@ -28,6 +28,22 @@ At this time, the following DiskStation models are supported by the script:
 * DS212+
 * DS213
 * DS411
+* ----------
+* DS109+
+* DS209+II
+* DS409+
+* DS509+
+* RS409(RP)+
+* DS209+
+* DS408
+* DS508
+* RS408(RP)
+* DS110+
+* DS210+
+* DS410
+* DS213+
+* DS413
+* ----------
 * DS710+
 * DS411+II
 * DS1010+
@@ -48,3 +64,4 @@ At this time, the following DiskStation models are supported by the script:
 * RS2414(RP)+
 * DS214play
 * DS415play
+* DS415+
