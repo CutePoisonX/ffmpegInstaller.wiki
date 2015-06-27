@@ -65,3 +65,6 @@ At this time, the following DiskStation models are supported by the script:
 * DS214play
 * DS415play
 * DS415+
+* DS1515+
+* DS1815+
+* DS3615xs
