@@ -28,6 +28,7 @@ At this time, the following DiskStation models are supported by the script:
 * DS212+
 * DS213
 * DS411
+* RS411 (thanks to [tobiasvogel](https://github.com/tobiasvogel))
 * ----------
 * DS109+
 * DS209+II
